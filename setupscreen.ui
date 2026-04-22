@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SetupScreen</class>
+ <widget class="QWidget" name="SetupScreen">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>720</width>
+    <height>540</height>
+   </rect>
+  </property>
+  <layout class="QVBoxLayout" name="outerLayout">
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+   <item>
+    <widget class="QFrame" name="cardFrame">
+     <property name="minimumWidth">
+      <number>360</number>
+     </property>
+     <property name="maximumWidth">
+      <number>360</number>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::StyledPanel</enum>
+     </property>
+     <property name="styleSheet">
+      <string>QFrame#cardFrame {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+}</string>
+     </property>
+     <layout class="QVBoxLayout" name="cardLayout">
+      <property name="leftMargin">
+       <number>28</number>
+      </property>
+      <property name="topMargin">
+       <number>24</number>
+      </property>
+      <property name="rightMargin">
+       <number>28</number>
+      </property>
+      <property name="bottomMargin">
+       <number>24</number>
+      </property>
+      <property name="spacing">
+       <number>14</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="titleLabel">
+        <property name="text">
+         <string>Matematik Yarışı</string>
+        </property>
+        <property name="styleSheet">
+         <string>font-size: 20px; font-weight: 500; color: #111; border: none;</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="subLabel">
+        <property name="text">
+         <string>İki oyuncu isimlerini girerek yarışa başlasın.</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="styleSheet">
+         <string>font-size: 13px; color: #666; border: none;</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="player1Row">
+        <property name="spacing">
+         <number>10</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="dot1">
+          <property name="minimumSize">
+           <size>
+            <width>12</width>
+            <height>12</height>
+           </size>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>12</width>
+            <height>12</height>
+           </size>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="styleSheet">
+           <string>background: #378ADD; border-radius: 6px; border: none;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="name1Edit">
+          <property name="placeholderText">
+           <string>1. Oyuncu adı</string>
+          </property>
+          <property name="maxLength">
+           <number>16</number>
+          </property>
+          <property name="styleSheet">
+           <string>QLineEdit {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #d0d0d0;
+    border-radius: 8px;
+    background: #f5f5f5;
+    color: #111;
+}
+QLineEdit:focus {
+    border-color: #378ADD;
+    background: white;
+}</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="player2Row">
+        <property name="spacing">
+         <number>10</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="dot2">
+          <property name="minimumSize">
+           <size>
+            <width>12</width>
+            <height>12</height>
+           </size>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>12</width>
+            <height>12</height>
+           </size>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="styleSheet">
+           <string>background: #D85A30; border-radius: 6px; border: none;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="name2Edit">
+          <property name="placeholderText">
+           <string>2. Oyuncu adı</string>
+          </property>
+          <property name="maxLength">
+           <number>16</number>
+          </property>
+          <property name="styleSheet">
+           <string>QLineEdit {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #d0d0d0;
+    border-radius: 8px;
+    background: #f5f5f5;
+    color: #111;
+}
+QLineEdit:focus {
+    border-color: #378ADD;
+    background: white;
+}</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QPushButton" name="startBtn">
+        <property name="text">
+         <string>Yarışı Başlat</string>
+        </property>
+        <property name="styleSheet">
+         <string>QPushButton {
+    background: #378ADD;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 11px;
+    font-size: 15px;
+    font-weight: 500;
+}
+QPushButton:hover { background: #2a6fb5; }
+QPushButton:pressed { background: #1e5a9c; }</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
